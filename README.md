@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Mi Primer ETL con Python
 
@@ -22,3 +23,7 @@ python etl.py
 
 ## Autor
 Sebastián Corrales G - 4/19/2026
+=======
+# mi-primer-etl
+" Mi primer ETL con Python
+>>>>>>> 898487a2119d5dbcaca68fde33cc2479e310a19f
