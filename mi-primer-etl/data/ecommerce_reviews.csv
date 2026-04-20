@@ -1,0 +1,101 @@
+review_id,product_id,customer_id,rating,title,comment,is_verified_purchase,helpful_votes,created_at
+1,15,19,3,Satisfecho,El producto es correcto pero la entrega tardó.,true,38,2025-08-04
+2,19,12,3,No tan bueno,Excelente relación calidad-precio.,false,38,2025-12-25
+3,8,8,5,Recomendado,"Superó mis expectativas, lo recomiendo totalmente.",true,3,2023-03-25
+4,10,22,3,Satisfecho,Cumple con lo prometido.,true,13,2023-11-05
+5,16,27,4,Muy bueno,Cumple con lo prometido.,false,33,2023-04-03
+6,20,11,4,Muy bueno,Llegó a tiempo y en perfecto estado.,true,4,2023-11-08
+7,16,5,4,Podría mejorar,Bueno pero esperaba un poco más.,false,42,2024-05-11
+8,15,9,5,Recomendado,Muy buena calidad por el precio.,true,21,2024-12-11
+9,1,27,1,Recomendado,El producto es correcto pero la entrega tardó.,true,4,2023-03-22
+10,4,13,3,No tan bueno,Bueno pero esperaba un poco más.,false,33,2025-11-02
+11,2,24,4,Recomendado,Llegó a tiempo y en perfecto estado.,true,36,2023-02-22
+12,14,21,4,Satisfecho,Cumple con lo prometido.,true,13,2023-01-25
+13,7,28,1,Podría mejorar,Llegó a tiempo y en perfecto estado.,true,26,2025-12-19
+14,5,21,1,Buena calidad,Muy buena calidad por el precio.,true,2,2024-01-11
+15,17,17,3,Excelente producto,Cumple con lo prometido.,true,46,2026-01-15
+16,10,10,1,Cumple expectativas,Bueno pero esperaba un poco más.,true,13,2023-09-14
+17,7,14,5,No tan bueno,"Superó mis expectativas, lo recomiendo totalmente.",true,30,2026-03-03
+18,1,8,3,Muy bueno,No cumplió mis expectativas.,false,48,2023-04-17
+19,7,4,4,Cumple expectativas,"Superó mis expectativas, lo recomiendo totalmente.",true,42,2024-09-06
+20,11,7,3,Cumple expectativas,Llegó a tiempo y en perfecto estado.,true,1,2024-04-03
+21,15,19,4,Satisfecho,Excelente relación calidad-precio.,true,29,2024-06-16
+22,12,14,2,Cumple expectativas,Llegó a tiempo y en perfecto estado.,true,33,2023-11-08
+23,4,6,2,Excelente producto,Excelente relación calidad-precio.,true,39,2026-03-06
+24,13,22,3,Buena calidad,Muy buena calidad por el precio.,true,38,2023-06-27
+25,11,12,2,Excelente producto,Excelente relación calidad-precio.,true,21,2024-06-10
+26,3,19,2,Podría mejorar,Muy buena calidad por el precio.,true,23,2025-06-05
+27,20,10,4,Cumple expectativas,"Superó mis expectativas, lo recomiendo totalmente.",true,13,2023-07-06
+28,15,6,1,Muy bueno,Excelente relación calidad-precio.,true,17,2025-07-18
+29,19,34,2,Podría mejorar,"Superó mis expectativas, lo recomiendo totalmente.",true,6,2023-01-20
+30,7,21,4,Cumple expectativas,Muy buena calidad por el precio.,true,33,2023-07-06
+31,20,17,5,Cumple expectativas,El producto es correcto pero la entrega tardó.,true,0,2025-10-21
+32,3,14,3,No tan bueno,No cumplió mis expectativas.,true,34,2026-01-17
+33,20,5,4,Satisfecho,Excelente relación calidad-precio.,true,13,2024-06-08
+34,7,5,4,Satisfecho,No cumplió mis expectativas.,true,13,2023-10-15
+35,9,25,2,Buena calidad,No cumplió mis expectativas.,false,46,2024-01-22
+36,5,3,2,Muy bueno,Llegó a tiempo y en perfecto estado.,true,34,2024-06-13
+37,18,30,5,Satisfecho,No cumplió mis expectativas.,true,47,2026-03-13
+38,19,10,5,Muy bueno,Muy buena calidad por el precio.,false,10,2023-08-16
+39,10,10,3,Excelente producto,No cumplió mis expectativas.,true,38,2025-06-15
+40,14,1,1,No tan bueno,El producto es correcto pero la entrega tardó.,false,22,2025-12-08
+41,9,27,3,Podría mejorar,Bueno pero esperaba un poco más.,true,28,2024-01-31
+42,14,20,4,Buena calidad,No cumplió mis expectativas.,false,30,2023-06-01
+43,8,3,2,Excelente producto,No cumplió mis expectativas.,false,50,2026-01-23
+44,16,30,2,Podría mejorar,Muy buena calidad por el precio.,true,38,2024-01-30
+45,12,26,3,Excelente producto,Excelente relación calidad-precio.,true,9,2026-03-06
+46,18,7,5,Muy bueno,Cumple con lo prometido.,true,32,2023-03-06
+47,12,18,3,Cumple expectativas,Bueno pero esperaba un poco más.,true,41,2025-07-02
+48,9,34,1,Recomendado,Muy buena calidad por el precio.,true,50,2024-06-23
+49,10,14,1,Excelente producto,Cumple con lo prometido.,false,4,2024-03-27
+50,8,24,5,No tan bueno,Cumple con lo prometido.,false,41,2023-06-30
+51,13,30,4,Buena calidad,El producto es correcto pero la entrega tardó.,true,3,2024-03-20
+52,3,25,2,Cumple expectativas,Bueno pero esperaba un poco más.,false,32,2025-05-02
+53,7,19,4,Excelente producto,Excelente relación calidad-precio.,false,12,2025-04-20
+54,7,27,2,Excelente producto,Bueno pero esperaba un poco más.,true,11,2025-11-26
+55,9,1,2,Cumple expectativas,Bueno pero esperaba un poco más.,true,28,2024-11-15
+56,8,19,2,Cumple expectativas,Excelente relación calidad-precio.,false,17,2026-04-16
+57,5,10,1,Excelente producto,El producto es correcto pero la entrega tardó.,true,25,2023-06-22
+58,10,1,2,Buena calidad,El producto es correcto pero la entrega tardó.,true,44,2023-07-03
+59,11,28,1,Cumple expectativas,Muy buena calidad por el precio.,true,18,2023-08-15
+60,15,15,1,Muy bueno,El producto es correcto pero la entrega tardó.,true,44,2025-10-12
+61,16,24,3,Buena calidad,Cumple con lo prometido.,false,25,2024-11-23
+62,2,12,5,Cumple expectativas,Muy buena calidad por el precio.,false,7,2023-05-11
+63,4,5,3,Recomendado,No cumplió mis expectativas.,false,41,2024-05-31
+64,19,32,1,Satisfecho,El producto es correcto pero la entrega tardó.,true,41,2024-03-26
+65,11,16,2,Excelente producto,Excelente relación calidad-precio.,true,40,2023-04-26
+66,10,29,5,Satisfecho,El producto es correcto pero la entrega tardó.,true,8,2023-09-05
+67,8,19,2,Cumple expectativas,Excelente relación calidad-precio.,true,21,2026-03-29
+68,1,11,3,Recomendado,Excelente relación calidad-precio.,true,17,2023-08-11
+69,19,21,2,Recomendado,Muy buena calidad por el precio.,true,1,2026-01-01
+70,8,1,2,Recomendado,No cumplió mis expectativas.,false,23,2024-12-14
+71,14,7,1,Satisfecho,Excelente relación calidad-precio.,true,10,2025-06-01
+72,17,14,3,Podría mejorar,Bueno pero esperaba un poco más.,false,44,2025-05-14
+73,7,10,5,Podría mejorar,El producto es correcto pero la entrega tardó.,true,11,2024-07-20
+74,1,16,2,Buena calidad,No cumplió mis expectativas.,true,0,2024-07-16
+75,3,25,1,Cumple expectativas,"Superó mis expectativas, lo recomiendo totalmente.",true,31,2025-07-26
+76,20,28,5,Buena calidad,No cumplió mis expectativas.,true,10,2025-02-24
+77,4,14,3,Podría mejorar,"Superó mis expectativas, lo recomiendo totalmente.",false,3,2024-10-16
+78,14,8,1,No tan bueno,Muy buena calidad por el precio.,true,7,2024-01-26
+79,5,8,2,No tan bueno,Muy buena calidad por el precio.,false,18,2025-04-10
+80,2,30,4,Muy bueno,"Superó mis expectativas, lo recomiendo totalmente.",true,27,2024-09-24
+81,12,3,2,Podría mejorar,Llegó a tiempo y en perfecto estado.,true,16,2024-02-27
+82,10,5,5,Muy bueno,Muy buena calidad por el precio.,false,36,2023-12-30
+83,2,12,3,Satisfecho,Bueno pero esperaba un poco más.,true,13,2024-01-25
+84,7,26,2,Muy bueno,"Superó mis expectativas, lo recomiendo totalmente.",false,0,2024-09-10
+85,17,11,2,Excelente producto,Llegó a tiempo y en perfecto estado.,false,21,2023-06-30
+86,1,7,4,Muy bueno,Llegó a tiempo y en perfecto estado.,true,32,2023-10-27
+87,13,27,3,Satisfecho,No cumplió mis expectativas.,true,10,2024-11-14
+88,5,29,5,Satisfecho,"Superó mis expectativas, lo recomiendo totalmente.",false,48,2024-10-27
+89,13,6,4,No tan bueno,Excelente relación calidad-precio.,false,18,2023-03-19
+90,8,7,1,No tan bueno,No cumplió mis expectativas.,true,33,2024-12-19
+91,17,16,4,Cumple expectativas,Excelente relación calidad-precio.,true,13,2024-09-02
+92,11,6,4,Muy bueno,Bueno pero esperaba un poco más.,true,31,2023-05-09
+93,8,10,1,Podría mejorar,Bueno pero esperaba un poco más.,true,1,2023-02-17
+94,14,32,5,Excelente producto,El producto es correcto pero la entrega tardó.,true,8,2023-11-27
+95,19,12,2,Buena calidad,Excelente relación calidad-precio.,true,12,2025-02-19
+96,17,29,3,Buena calidad,Cumple con lo prometido.,true,36,2023-05-04
+97,13,29,4,No tan bueno,El producto es correcto pero la entrega tardó.,true,42,2024-09-26
+98,14,5,3,Excelente producto,No cumplió mis expectativas.,true,2,2026-01-18
+99,12,15,5,Cumple expectativas,El producto es correcto pero la entrega tardó.,true,20,2023-10-14
+100,13,14,3,Excelente producto,El producto es correcto pero la entrega tardó.,true,32,2025-03-03

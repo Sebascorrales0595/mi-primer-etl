@@ -1,0 +1,9 @@
+supplier_id,supplier_name,contact_name,email,phone,address,rating,is_active
+1,Distribuidora Norte,Juan Pérez,contact@distribuidoranorte.com,+1 707-559-1306,3330 Santa Fe,4,true
+2,Importadora Sur,Carlos López,contact@importadorasur.com,+1 841-411-9069,1624 Buenos Aires,5,true
+3,Mayorista Central,Ana Martínez,contact@mayoristacentral.com,+1 431-410-6541,5627 Mendoza,4.8,true
+4,Logística Express,Juan Pérez,contact@logísticaexpress.com,+1 330-787-2394,5484 Rosario,4.7,true
+5,Proveedores Unidos,Juan Pérez,contact@proveedoresunidos.com,+1 343-638-9766,2855 Mendoza,3.1,true
+6,Global Supply,Carlos López,contact@globalsupply.com,+1 733-654-2214,9141 Rosario,3.7,true
+7,FastImport,Carlos López,contact@fastimport.com,+1 557-759-3722,4841 Mar del Plata,4.2,true
+8,QualitySource,Ana Martínez,contact@qualitysource.com,+1 823-299-4219,5433 Neuquén,4.9,true
